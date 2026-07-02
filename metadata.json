@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Ajuda Escolar AI",
+  "description": "Um tutor inteligente de Inteligência Artificial para estudantes do 1º ao 9º ano. Ajuda com explicações, tira dúvidas e gera exercícios interativos para estudar melhor!",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

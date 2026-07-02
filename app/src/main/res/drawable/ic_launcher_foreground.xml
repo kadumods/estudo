@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Open Book Silhouette (Centered in 66dp safe zone) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,34 C44,34 32,38 24,42 L24,78 C32,74 44,70 54,72 C64,70 76,74 84,78 L84,42 C76,38 64,34 54,34 Z" />
+    
+    <!-- Spine dividing the book pages -->
+    <path
+        android:strokeColor="#6200EE"
+        android:strokeWidth="1.8"
+        android:pathData="M54,36 L54,71" />
+
+    <!-- Sparkle / Star of intelligence rising above the open book -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M54,14 L57,22 L65,23 L59,29 L60,37 L54,33 L48,37 L49,29 L43,23 L51,22 Z" />
+</vector>
